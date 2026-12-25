@@ -1,0 +1,9 @@
+# Caption and crop anchor (Center, Top, Bottom, Left, Right, Smart) for each travel photo, keyed by file name without extension
+1-macau: {caption: 'Macau', anchor: 'Center'}
+2-hooker-valley: {caption: 'Hooker Valley, New Zealand', anchor: 'Center'}
+3-barcelona: {caption: 'Barcelona, Spain', anchor: 'Center'}
+4-sydney-night: {caption: 'Sydney, Australia', anchor: 'Center'}
+1-chiang-mai: {caption: 'Chiang Mai, Thailand', anchor: 'Center'}
+2-georgia: {caption: 'Georgia', anchor: 'Center'}
+3-peterhof: {caption: 'Peterhof, Saint Petersburg', anchor: 'Center'}
+4-sydney-day: {caption: 'Sydney, Australia', anchor: 'Center'}

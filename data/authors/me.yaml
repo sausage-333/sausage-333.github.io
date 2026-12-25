@@ -1,0 +1,134 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Kangwook Jang
+  given: Kangwook
+  family: Jang
+  alternate: '장강욱'
+postnominals:
+  - PhD
+role: Research Scientist
+bio: |
+  Kangwook Jang is a Research Scientist on the Speech Conversational Team at SB Intuitions,
+  working on simultaneous speech-to-speech translation.
+affiliations:
+  - name: SB Intuitions
+    url: https://www.sbintuitions.co.jp/
+
+links:
+  - icon: at-symbol
+    url: mailto:kwjang97@gmail.com
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/kangwook-jang-b5079a17b/
+    label: LinkedIn
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=p8GFX-sAAAAJ
+    label: Google Scholar
+  - icon: academicons/cv
+    url: uploads/resume.pdf
+    label: CV
+
+interests:
+  - Simultaneous Speech-to-Speech Translation
+  - Full-duplex Speech Models
+  - Model Compression for Speech Domain
+  - Automatic Speech Recognition
+
+education:
+  - degree: Integrated Ph.D. in Electrical Engineering
+    institution: KAIST
+    year: '2020 to 2025'
+    start: 2020-03-01
+    end: 2025-08-31
+    summary: |
+      Advised by Prof. Hoi-Rin Kim. Dissertation: *Compressing Speech Foundation Models with
+      Knowledge Distillation and Architectural Re-Design of Transformer*.
+  - degree: B.Sc. in Electrical Engineering
+    institution: KAIST
+    year: '2015 to 2020'
+    start: 2015-03-01
+    end: 2020-02-29
+    summary: |
+      Minors in Mathematical Sciences and Intellectual Property.
+
+experience:
+  - role: Research Scientist, Speech Conversational Team
+    org: SB Intuitions
+    location: Tokyo, Japan (fully remote from Osaka)
+    start: 2026-12-01
+    summary: |
+      Developing simultaneous speech-to-speech translation systems.
+  - role: Post-doctoral Associate
+    org: KAIST
+    location: Daejeon, Republic of Korea
+    start: 2025-09-01
+    end: 2026-10-31
+    summary: |
+      Mentored by Prof. Joon Son Chung. Developed the Korean automatic speech recognition (ASR)
+      component of a voice phishing detection system.
+  - role: Intern
+    org: Naver Corporation
+    location: Seongnam, Republic of Korea
+    start: 2018-03-01
+    end: 2018-08-31
+    summary: |
+      3D audio rendering with head-related transfer functions. Used Prony's method to approximate
+      the head-related impulse response, making binaural filtering faster.
+
+skills:
+  - name: Programming
+    items:
+      - label: Python
+      - label: C++
+      - label: MATLAB
+  - name: Machine Learning
+    items:
+      - label: PyTorch
+      - label: Scikit-learn
+  - name: Speech Toolkits
+    items:
+      - label: s3prl
+      - label: fairseq
+      - label: SpeechBrain
+      - label: ESPnet
+
+languages:
+  - name: Korean
+    level: 5
+    label: Native
+  - name: English
+    level: 4
+    label: Professional
+
+awards:
+  - title: Outstanding Reviewer Award
+    awarder: Interspeech 2026
+    date: "2026-09-01"
+    icon: hero/trophy
+  - title: Best Student Paper Award
+    awarder: ICASSP 2024
+    date: "2024-04-01"
+    summary: One of the top 5 papers among all accepted student papers.
+    icon: hero/trophy
+  - title: Best Paper Award
+    awarder: CEIC 2023
+    date: "2023-12-01"
+    summary: Top 7% of accepted papers.
+    icon: hero/trophy
+  - title: Government-Sponsored Scholarship
+    awarder: KAIST
+    date: "2020-03-01"
+    summary: Mar 2020 to Feb 2025.
+    icon: hero/academic-cap
+  - title: National Scholarship for Science & Engineering
+    awarder: Korea Student Aid Foundation
+    date: "2017-03-01"
+    summary: Mar 2017 to Feb 2019.
+    icon: hero/academic-cap
+  - title: Full Tuition Scholarship
+    awarder: KAIST
+    date: "2015-03-01"
+    summary: Mar 2015 to Feb 2019.
+    icon: hero/academic-cap

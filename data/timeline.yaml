@@ -1,0 +1,26 @@
+- kind: edu
+  period: 'Mar 2015 to Feb 2020'
+  title: 'B.Sc. in Electrical Engineering'
+  org: KAIST
+  detail: 'Minors in Mathematical Sciences and Intellectual Property.'
+- kind: work
+  period: 'Mar 2018 to Aug 2018'
+  title: 'Intern'
+  org: Naver Corporation
+  detail: '3D audio rendering with head-related transfer functions.'
+- kind: edu
+  period: 'Mar 2020 to Aug 2025'
+  title: 'Integrated Ph.D. in Electrical Engineering'
+  org: KAIST
+  detail: 'Advised by Prof. Hoi-Rin Kim. Dissertation on compressing speech foundation models.'
+- kind: work
+  period: 'Sep 2025 to Oct 2026'
+  title: 'Post-doctoral Associate'
+  org: KAIST
+  detail: 'With Prof. Joon Son Chung. Korean ASR for voice phishing detection.'
+- kind: work
+  period: 'Dec 2026 to now'
+  title: 'Research Scientist'
+  org: SB Intuitions
+  detail: 'Speech Conversational Team. Simultaneous speech-to-speech translation.'
+  current: true

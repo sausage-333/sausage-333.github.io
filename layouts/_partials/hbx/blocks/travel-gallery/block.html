@@ -1,0 +1,34 @@
+{{/* Local block: short travel note and a small photo gallery, with a separate photo set for light and dark mode.
+     Light-mode photos: assets/media/travel/light/   Dark-mode photos: assets/media/travel/dark/   (jpg/png/webp, sorted by file name)
+     If only one set has photos, both modes show that set. With none yet, shows placeholder tiles for each mode. */}}
+{{ $block := .wcBlock }}
+{{ $content := $block.content | default dict }}
+{{ $design := $block.design | default dict }}
+{{ $pat := "{jpg,jpeg,png,webp,JPG,JPEG,PNG}" }}
+{{ $light := resources.Match (printf "media/travel/light/*.%s" $pat) }}
+{{ $dark := resources.Match (printf "media/travel/dark/*.%s" $pat) }}
+{{ if not $light }}{{ $light = $dark }}{{ end }}
+{{ if not $dark }}{{ $dark = $light }}{{ end }}
+{{ $slots := index $design "placeholders" | default 4 }}
+<div class="tg-wrap">
+  {{ with index $content "title" }}<h2 class="tg-title">{{ . }}</h2>{{ end }}
+  {{ with index $content "text" }}<div class="tg-text">{{ . | markdownify }}</div>{{ end }}
+  {{ range slice (dict "mode" "light" "photos" $light) (dict "mode" "dark" "photos" $dark) }}
+    {{ $mode := .mode }}{{ $photos := .photos }}
+    <div class="tg-grid tg-set-{{ $mode }} tg-n{{ if $photos }}{{ len $photos }}{{ else }}{{ $slots }}{{ end }}">
+      {{ if $photos }}
+        {{ range $photos }}
+          {{ $key := path.BaseName .Name }}
+          {{ $meta := index (hugo.Data.travel_captions | default dict) $key | default dict }}
+          {{ $cap := index $meta "caption" }}
+          {{ $img := .Fill (printf "720x960 %s webp q82" (index $meta "anchor" | default "Center")) }}
+          <figure class="tg-item"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $cap | default "Travel photo" }}" loading="lazy">{{ with $cap }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+        {{ end }}
+      {{ else }}
+        {{ range seq $slots }}
+          <figure class="tg-item tg-empty" aria-hidden="true"><span>{{ if eq $mode "dark" }}Dark{{ else }}Light{{ end }} mode photo {{ . }}</span></figure>
+        {{ end }}
+      {{ end }}
+    </div>
+  {{ end }}
+</div>

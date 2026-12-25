@@ -1,0 +1,24 @@
+{{/* Local block: education and career on one timeline, oldest on the left, arrow pointing to now. Data: data/timeline.yaml */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $content := $block.content | default dict }}
+{{ $design := $block.design | default dict }}
+{{ $detail := index $design "detail" | default false }}
+{{ $items := hugo.Data.timeline | default slice }}
+<div class="lt-wrap">
+  {{ with index $content "title" }}<h2 class="lt-title">{{ . }}</h2>{{ end }}
+  <div class="lt-legend"><span class="lt-dot lt-edu"></span>Education <span class="lt-dot lt-work"></span>Career</div>
+  <ol class="lt-track{{ if $detail }} lt-detailed{{ end }}">
+    {{ range $items }}
+    <li class="lt-item lt-{{ .kind }}{{ if .current }} lt-current{{ end }}">
+      <span class="lt-node" aria-hidden="true"></span>
+      <div class="lt-card">
+        <div class="lt-period">{{ .period }}</div>
+        <div class="lt-role">{{ .title }}</div>
+        <div class="lt-org">{{ .org }}</div>
+        {{ if $detail }}{{ with .detail }}<div class="lt-detail">{{ . }}</div>{{ end }}{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</div>
